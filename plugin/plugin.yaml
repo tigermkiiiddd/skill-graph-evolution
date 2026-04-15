@@ -1,0 +1,13 @@
+name: skill-graph
+version: 0.1.0
+description: Constraint tree for project knowledge — auto-extract, organize as mind-map, challenge/verify constraints
+author: Tiger
+requires_env: []
+provides_tools:
+  - skill_graph_constraint
+  - skill_graph_query
+provides_hooks:
+  - post_llm_call
+  - post_tool_call
+  - on_session_start
+  - on_session_end
